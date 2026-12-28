@@ -50,12 +50,7 @@ if prompt:
             try:
                 response = client.models.generate_content(
                     model="gemini-3.8-flash",
-                    contents=(
-                        "You are MyChatGPT, a helpful AI assistant. "
-                        "Answer clearly and simply.\n\n"
-                        + history
-                        + "\nassistant:"
-                    )
+                    contents=prompt
                 )
 
                 answer = response.text
